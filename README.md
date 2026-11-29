@@ -208,6 +208,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)
 
+- **[Pocketfair](https://hoanghoang290393.github.io/pocketfair/)** - 93 small single-file HTML5 games that run in any browser with no install: daily word and number puzzles, sudoku, nonograms, minesweeper, mahjong solitaire, and card and board games against the computer. [[source]](https://github.com/hoanghoang290393/pocketfair)
+
 ## Racing games
 
 - **[Dust Racing 2D](https://github.com/juzzlin/DustRacing2D)** - A traditional top-down car racing game including a level editor. [[source]](https://github.com/cflavio/yorg)

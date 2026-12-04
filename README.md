@@ -425,6 +425,7 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 - **[FreeOrion](https://www.freeorion.org/index.php/Main_Page)** - A free, open source, turn-based space empire and galactic conquest (4X) computer game. [[source]](https://github.com/freeorion/freeorion)
 
+- **[Granada](https://games.islam.museum/granada/?lang=en)** - Granada: The Last Kingdom of al-Andalus is a free, open-source browser strategy game: steward a Nasrid valley in the last kingdom of al-Andalus for a year, managing water, harvest and market to survive the winter. Developed with AI assistance. [[source]](https://github.com/amado2k5/islam-museum)
 - **[Hnefatafl](https://hnefatafl.org/)** - The game of Copenhagen Hnefatafl. Sort of like chess. [[source]](https://github.com/dcampbell24/hnefatafl)
 
 - **[OpenPanzer](https://www.linuxconsulting.ro/openpanzer)** - Javascript/HTML5 rewrite of [Panzer General II](https://en.wikipedia.org/wiki/Panzer_General_II) game. [[source]](https://github.com/nicupavel/openpanzer)

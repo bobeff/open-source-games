@@ -387,6 +387,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 - **[Pooltool](https://pooltool.readthedocs.io)** - A sandbox billiards game that emphasizes realistic physics. [[source]](https://github.com/ekiefl/pooltool)
 
+- **[Rookie Pool](https://rookie-pool.pages.dev)** - Vibecoded 3D American 8-ball and snooker with same-screen singles and doubles. [[source]](https://github.com/dijedontahiri/rookie-pool)
+
 ## Third-Person games
 
 - **[Command & Conquer Renegade](https://en.wikipedia.org/wiki/Command_%26_Conquer:_Renegade)** - [[source]](https://github.com/electronicarts/CnC_Renegade)

@@ -373,6 +373,7 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Sandbox games
 
+- **[Metacube](https://metacube.games)** - Free-to-play multiplayer 3D voxel browser MMO where players break 16,777,216 shared blocks and fight multi-phase bosses. [[source]](https://github.com/metacube-games/metacube.games)
 - **Minosoft** - An open source minecraft client, written from scratch in Kotlin (and java). [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
 
 ## Shoot 'em up games

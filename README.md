@@ -43,6 +43,8 @@ This is a list of different open-source video games and commercial video games o
 
 ## Business and Tycoon games
 
+- **[Berlin Syndikat](https://damiendrash.github.io/berlin-syndikat)** - Browser crime and business strategy game on the real map of Berlin: run jobs on foot and by car in a 3D city generated from OpenStreetMap, then build a syndicate with crew, turf and front businesses. [[source]](https://github.com/DamienDrash/berlin-syndikat)
+
 - **[CorsixTH](https://corsixth.com)** - Open source clone of [Theme Hospital](https://en.wikipedia.org/wiki/Theme_Hospital). [[source]](https://github.com/CorsixTH/CorsixTH)
 
 - **[Hurry Curry!](https://hurrycurry.org)** - Cooperative fast-paced multiplayer cooking game. [[source]](https://codeberg.org/hurrycurry/hurrycurry)

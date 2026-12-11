@@ -208,6 +208,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)
 
+- **[Word Ladder Game](https://getwordladder.com)** - Browser adaptation of Lewis Carroll's Doublets word ladder and 79,648-word Word Chain puzzle with shortest-path BFS solver. [[source]](https://github.com/soler-yang/word-ladder-bfs-solver)
+
 ## Racing games
 
 - **[Dust Racing 2D](https://github.com/juzzlin/DustRacing2D)** - A traditional top-down car racing game including a level editor. [[source]](https://github.com/cflavio/yorg)

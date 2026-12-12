@@ -53,6 +53,8 @@ This is a list of different open-source video games and commercial video games o
 
 - **[OpenTTD](https://www.openttd.org)** - An open source simulation game based upon *[Transport Tycoon Deluxe](https://en.wikipedia.org/wiki/Transport_Tycoon)*. [[source]](https://github.com/OpenTTD/OpenTTD)
 
+- **[Waybill](https://yorben.me/waybill)** - Logistics idle game for iPad in toy-scale 3D, where you grow one loading bay into a network of trucks, ships, trains and rockets. Made with Swift and RealityKit. [[source]](https://github.com/Yvsleyen00941/Waybill)
+
 ## City-Building games
 
 - **[Akhenaten](https://dalerank.itch.io/akhenaten)** - A strategic city-building game, based on assets and gameplay mechanics from *[Pharaoh + Cleopatra](https://en.wikipedia.org/wiki/Pharaoh_(video_game))* title, where players take on the role of a ruler and mayor of ancient Egyptian civilization. [[source]](https://github.com/dalerank/Akhenaten)

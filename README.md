@@ -91,6 +91,8 @@ This is a list of different open-source video games and commercial video games o
 
 - **[Red Eclipse](https://www.redeclipse.net)** - An old-school arena shooter for the modern age. [[source]](https://github.com/redeclipse/base) **Engine: [CUBE](https://www.redeclipse.net)** [[source]](https://github.com/bsegovia/cube)
 
+- **[Rewinders](https://github.com/FilledDown/Rewinders)** - A free multiplayer first-person fist-fighting arena game where your clock is your life: every hit steals time from your opponent. Written in C++ and OpenGL with no engine. [[source]](https://github.com/FilledDown/Rewinders)
+
 - **Surreal Engine** - [Unreal Tournament](https://en.wikipedia.org/wiki/Unreal_Tournament) Engine Reimplementation. [[source]](https://github.com/dpjudas/SurrealEngine)
 
 - **[The Dark Mod](https://www.thedarkmod.com/main)** - First-person stealth video game. [[source]](https://svn.thedarkmod.com/publicsvn/darkmod_src/trunk)

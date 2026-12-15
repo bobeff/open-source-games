@@ -67,6 +67,8 @@ This is a list of different open-source video games and commercial video games o
 
 - **Julius** - An open source re-implementation of *[Caesar III](https://en.wikipedia.org/wiki/Caesar_III)*. [[source]](https://github.com/bvschaik/julius)
 
+- **[Micropolis Java](https://micropolis.daniel-heid.de)** - A maintained Java version of the open-source city simulator Micropolis, based on MicropolisJ. [[source]](https://github.com/dheid/micropolis)
+
 - **[micropolisJS](http://www.graememcc.co.uk/micropolisJS)** - A handmade Javascript port of the open-source city simulator *[Micropolis](https://mvolution.itch.io/micropolis)*. [[source]](https://github.com/graememcc/micropolisJS)
 
 - **[Unknown Horizons](https://unknown-horizons.org)** - A 2D realtime strategy simulation with an emphasis on economy and city building.

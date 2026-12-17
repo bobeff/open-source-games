@@ -374,6 +374,7 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 ## Sandbox games
 
 - **Minosoft** - An open source minecraft client, written from scratch in Kotlin (and java). [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
+- **[rustcraft](https://rustcraft.dev)** - Voxel sandbox game written in Rust with Bevy: survival, space travel, WebAssembly mods and online multiplayer. [[source]](https://github.com/rustcraft-dev/rustcraft)
 
 ## Shoot 'em up games
 

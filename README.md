@@ -202,6 +202,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 ## Puzzle games
 
+- **[Block Puzzle](https://www.blockpuzzletorture.store)** - Browser block puzzle where pieces cannot be rotated, so oversized blocks can be cut with scissors to fill every cell of the board. [[source]](https://github.com/sherotree/block-puzzle)
+
 - **[BlockOut II](http://www.blockout.net/blockout2)** - A free adaptation of the original BlockOut® DOS game edited by California Dreams in 1989. [[source]](https://sourceforge.net/projects/blockout/files/blockout/BlockOut%202.5)
 
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)

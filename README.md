@@ -373,6 +373,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Sandbox games
 
+- **[Birdwatching Simulator](https://bubosoft.itch.io/birdwatching-simulator)** - Explore a rainforest and photograph birds on foot or from a first-person drone. [[source]](https://github.com/buboware/birdwatch)
+
 - **Minosoft** - An open source minecraft client, written from scratch in Kotlin (and java). [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
 
 ## Shoot 'em up games

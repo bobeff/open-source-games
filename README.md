@@ -373,6 +373,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Sandbox games
 
+- **[Cavaria](https://svviitzerland.github.io/Cavaria)** - A 2D mining and colony game written in Rust. Dig deep, build a base and lead a small crew of miners in an endless world. [[source]](https://github.com/svviitzerland/Cavaria)
+
 - **Minosoft** - An open source minecraft client, written from scratch in Kotlin (and java). [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
 
 ## Shoot 'em up games

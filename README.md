@@ -53,6 +53,7 @@ This is a list of different open-source video games and commercial video games o
 
 - **[OpenTTD](https://www.openttd.org)** - An open source simulation game based upon *[Transport Tycoon Deluxe](https://en.wikipedia.org/wiki/Transport_Tycoon)*. [[source]](https://github.com/OpenTTD/OpenTTD)
 
+- **[Spam to Sats](https://spamtosats.com)** - Educational Bitcoin mining incremental game with real SHA-1 and SHA-256d hashing, from Hashcash to Taproot. [[source]](https://github.com/SpamToSats/spam-to-sats)
 ## City-Building games
 
 - **[Akhenaten](https://dalerank.itch.io/akhenaten)** - A strategic city-building game, based on assets and gameplay mechanics from *[Pharaoh + Cleopatra](https://en.wikipedia.org/wiki/Pharaoh_(video_game))* title, where players take on the role of a ruler and mayor of ancient Egyptian civilization. [[source]](https://github.com/dalerank/Akhenaten)

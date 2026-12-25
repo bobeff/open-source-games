@@ -395,6 +395,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 - **[Lugaru: The Rabbit's Foot](http://www.wolfire.com/lugaru)** - Cross-platform, open-source 3D action game. [[source]](https://github.com/WolfireGames/lugaru)
 
+- **[Noche de Golpe](https://github.com/loganknox/noche-de-golpe)** - Multiplayer heist game for the browser. Robbers against police in a 3D city, with cars and bots. [[source]](https://github.com/loganknox/noche-de-golpe)
+
 - **[OpenLara](http://xproger.info/projects/OpenLara)** - Classic Tomb Raider open-source engine. [[source]](https://github.com/XProger/OpenLara)
 
 - **[OpenRW](https://openrw.org)** - A [Grand Theft Auto III](https://en.wikipedia.org/wiki/Grand_Theft_Auto_III) re-implementation. [[source]](https://github.com/rwengine/openrw)

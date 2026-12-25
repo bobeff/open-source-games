@@ -373,6 +373,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Sandbox games
 
+- **[Canvas OLED Screen Crack & CPS Clicker](https://yhlzluo.github.io/canvas-screen-crack-and-clicker-demo/)** - Zero-dependency single-file HTML5 Canvas tactile sandbox (OLED screen fracture + CPS overdrive button) with procedural Web Audio SFX. [[source]](https://github.com/yhlzluo/canvas-screen-crack-and-clicker-demo)
+
 - **Minosoft** - An open source minecraft client, written from scratch in Kotlin (and java). [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
 
 ## Shoot 'em up games

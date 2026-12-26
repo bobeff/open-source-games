@@ -373,6 +373,7 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Sandbox games
 
+- **[Grainfall](https://snoopyzak.itch.io/grainfall)** - A falling-sand physics sandbox with 20 reacting elements, written in C++20 and playable in the browser through WebAssembly. [[source]](https://github.com/snoopyzak/grainfall)
 - **Minosoft** - An open source minecraft client, written from scratch in Kotlin (and java). [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
 
 ## Shoot 'em up games

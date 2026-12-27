@@ -373,6 +373,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Sandbox games
 
+- **[Matter Workshop](https://shengtenghou4-star.github.io/matter-workshop)** - Browser-based pixel sandbox with 86 materials, flowing water, heat and electrical circuits in creative and survival modes. [[source]](https://github.com/shengtenghou4-star/matter-workshop)
+
 - **Minosoft** - An open source minecraft client, written from scratch in Kotlin (and java). [[source]](https://github.com/bixilon/minosoft) [[source]](https://gitlab.bixilon.de/bixilon/minosoft)
 
 ## Shoot 'em up games

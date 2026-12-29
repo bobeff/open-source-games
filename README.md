@@ -206,6 +206,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)
 
+- **[Tessera](https://greyharbor.net/games/Tessera)** - A 3D falling-block puzzle, Blast arenas, Rapier 3D physics tower, and sandbox with nine simulated materials. [[source]](https://github.com/ChipCreates/Tessera)
+
 - **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)
 
 ## Racing games

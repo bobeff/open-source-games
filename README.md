@@ -437,6 +437,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 - **[VCMI Project](https://vcmi.eu)** - Open-source engine for [Heroes of Might and Magic III](https://en.wikipedia.org/wiki/Heroes_of_Might_and_Magic_III). [[source]](https://github.com/vcmi/vcmi)
 
+- **[Xiangqi Arena](https://shengtenghou4-star.github.io/xiangqi-arena)** - Play Chinese chess in a browser, replay the moves and export a game record. [[source]](https://github.com/shengtenghou4-star/xiangqi-arena)
+
 ## Other lists
 
 - **[Awesome Game Remakes](https://github.com/radek-sprta/awesome-game-remakes)**

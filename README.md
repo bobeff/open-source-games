@@ -377,6 +377,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Shoot 'em up games
 
+- **[Arctron](https://greyharbor.net/games/Arctron)** - A vector arcade tube shooter inspired by classic coin-op games, built with Rust/WASM, React, and Tauri 2. [[source]](https://github.com/ChipCreates/arctron)
+
 - **[SDL Sopwith](https://fragglet.github.io/sdl-sopwith)** - A port of the classic biplane shoot ‘em-up “Sopwith” to run on modern computers and operating systems. [[source]](https://github.com/fragglet/sdl-sopwith)
 
 - **[Taisei Project](https://taisei-project.org)** - A free and open-source fangame of the [Tōhō series](https://en.wikipedia.org/wiki/Touhou_Project), written in C using SDL3 and OpenGL. [[source]](https://github.com/taisei-project/taisei)

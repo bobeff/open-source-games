@@ -25,6 +25,7 @@ This is a list of different open-source video games and commercial video games o
 
 ## Action games
 
+- **[Dogfight '44](https://smartalb.github.io/dogfight-44)** - Browser-based WWII air combat game with AI duels and multiplayer arenas. [[source]](https://github.com/SmartALB/dogfight-44)
 - **[Hypersomnia](https://hypersomnia.io)** - Competitive top-down shooter with extreme dynamics and pixely nostalgia. Comes with a built-in map Editor. [[source]](https://github.com/TeamHypersomnia/Hypersomnia)
 
 ## Adventure games

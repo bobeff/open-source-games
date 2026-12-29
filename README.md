@@ -206,6 +206,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)
 
+- **[Solitude](https://greyharbor.net/games/Solitude)** - A solitaire collection with ten variants (Klondike to Scorpion), a Rust/WASM solver, and winnable Klondike hands. [[source]](https://github.com/ChipCreates/Solitude)
+
 - **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)
 
 ## Racing games

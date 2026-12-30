@@ -244,6 +244,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **Freeserf.net** - Аn authentic remake of the game [The Settlers I](https://en.wikipedia.org/wiki/The_Settlers) by [BlueByte](https://en.wikipedia.org/wiki/Ubisoft_Blue_Byte). [[source]](https://github.com/Pyrdacor/freeserf.net)
 
+- **[invade.io](https://macarronesc.github.io/invade.io)** - Offline, ad-free real-time territory conquest game on real-world Natural Earth maps built with Godot 4. [[source]](https://github.com/macarronesc/invade.io)
+
 - **[Keeper FX](https://keeperfx.net)** - An open-source remake and fan expansion of [Dungeon Keeper](https://en.wikipedia.org/wiki/Dungeon_Keeper). [[source]](https://github.com/dkfans/keeperfx)
 
 - **[Mindustry](https://mindustrygame.github.io)** - A sandbox tower-defense game. [[source]](https://github.com/Anuken/Mindustry)

@@ -204,6 +204,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **[BlockOut II](http://www.blockout.net/blockout2)** - A free adaptation of the original BlockOut® DOS game edited by California Dreams in 1989. [[source]](https://sourceforge.net/projects/blockout/files/blockout/BlockOut%202.5)
 
+- **play-js-games** - A zero-dependency Vanilla JS browser arcade featuring drawing, physics, and logic mini-games with smart AI bots, deterministic daily seeds, local elimination brackets, and a live Big-O algorithm visualizer. [source](https://github.com/VM-64/play-js-games)
+
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)
 
 - **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)

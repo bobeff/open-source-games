@@ -206,8 +206,9 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)
 
-- **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)
+- **[Reverse CAPTCHA — Prove You're Not an AI](https://duomika.com/play/prove-you-are-not-ai)** - A 10-level, zero-dependency single-file HTML5 comedic puzzle game where the "I'm not a robot" checkbox grows legs and flees your cursor. [[source]](https://github.com/shijie617/reverse-captcha-html5)
 
+- **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)
 ## Racing games
 
 - **[Dust Racing 2D](https://github.com/juzzlin/DustRacing2D)** - A traditional top-down car racing game including a level editor. [[source]](https://github.com/cflavio/yorg)

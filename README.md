@@ -206,6 +206,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)
 
+- **play-js-games** - A zero-dependency Vanilla JS browser arcade featuring drawing, physics, and logic mini-games with smart AI bots, deterministic daily seeds, local elimination brackets, and a live Big-O algorithm visualizer. [source](https://github.com/VM-64/play-js-games)
+
 - **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)
 
 ## Racing games

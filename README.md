@@ -204,6 +204,8 @@ some of the mods made for them. [[source]](https://gitlab.com/Dringgstein/Comman
 
 - **[BlockOut II](http://www.blockout.net/blockout2)** - A free adaptation of the original BlockOut® DOS game edited by California Dreams in 1989. [[source]](https://sourceforge.net/projects/blockout/files/blockout/BlockOut%202.5)
 
+- **[Open Connections](https://eastling.github.io/open-connections)** - Zero-dependency 4x4 word-grouping puzzle game with 15 original boards, a headless JS engine, and an embeddable JSON sandbox. [[source]](https://github.com/eastling/open-connections)
+
 - **Portal64** - A demake (remake for an older platform) of [Portal](https://en.wikipedia.org/wiki/Portal_(video_game)) for the Nintendo 64. [[source]](https://github.com/mwpenny/portal64-still-alive)
 
 - **[Whatajong](https://whatajong.com)** - [[source]](https://github.com/masylum/whatajong)

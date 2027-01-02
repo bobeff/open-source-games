@@ -411,6 +411,8 @@ and a powerful UI. [[source]](https://github.com/ZeroK-RTS/Zero-K) **Engine: [Sp
 
 ## Turn-Based strategies
 
+- **[8th Rank](https://8thrank.app)** - Play chess against Stockfish or Maia offline and practise missed moves as puzzles. [[source]](https://github.com/Abhiraj-Tulsyan/eighth-rank)
+
 - [Ancient Beast](https://ancientbeast.com) - A turn based strategy indie game project played online against other people. [[source]](https://github.com/FreezingMoon/AncientBeast)
 
 - **[Athena Crisis](https://athenacrisis.com)** - A modern-retro turn-based tactical strategy game. [[source]](https://github.com/nkzw-tech/athena-crisis)
